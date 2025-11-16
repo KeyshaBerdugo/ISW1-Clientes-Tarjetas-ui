@@ -1,0 +1,79 @@
+.tarjeta-form-page {
+  background: linear-gradient(135deg, #f3e8ff, #e9d5ff);
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* centra verticalmente */
+
+  .form-container {
+    background: rgba(109, 40, 217, 0.1);
+    padding: 30px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      color: #4c1d95;
+      margin-bottom: 20px;
+    }
+
+    input,
+    select,
+    button {
+      width: 100%; /* todos ocupan el mismo ancho */
+      box-sizing: border-box; /* evita desbordes */
+    }
+
+    input,
+    select {
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #a78bfa;
+      font-size: 1rem;
+      background-color: #faf5ff;
+      outline: none;
+
+      &:focus {
+        border-color: #6d28d9;
+        box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.2);
+      }
+    }
+
+    button {
+      padding: 12px;
+      border-radius: 10px;
+      border: none;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+      margin-top: 10px;
+
+      &.btn-registrar {
+        background-color: #6d28d9;
+        color: #fff;
+
+        &:hover {
+          background-color: #8b5cf6;
+          transform: translateY(-2px);
+        }
+      }
+
+      &.btn-volver {
+        background-color: #d8b4fe;
+        color: #4c1d95;
+
+        &:hover {
+          background-color: #c4b5fd;
+        }
+      }
+    }
+  }
+}
